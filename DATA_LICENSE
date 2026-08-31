@@ -1,0 +1,15 @@
+CC BY 4.0 - Data License
+
+Aggregated datasets in data/telegram_jobs.csv, data/jobs_clean.csv, and
+data/exports/metrics_for_graphs.xlsx are licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+
+You are free to share and adapt with attribution:
+  "Algerian Developer Job Market 2024-2026 — Sources: Telegram Tech Jobs Occean, Trustme.work, Emploitic.com"
+
+Full text: https://creativecommons.org/licenses/by/4.0/
+
+Note:
+- Raw HTML exports (messages.html) and contact files (data/*contacts*.xlsx) are NOT included (PII).
+- Individual job descriptions remain copyright of their posters.
+- Code is MIT (see LICENSE).

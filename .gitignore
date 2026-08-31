@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Private / PII - never commit
+data/telegram_jobs_raw.csv
+data/*contacts*.csv
+data/*contacts*.xlsx
+data/*contact*.csv
+data/*contact*.xlsx
+data/raw/
+D_ChatExport*/
+ChatExport*/
+messages.html
+messages2.html
+*.html
+~$*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Large/derived - keep aggregated only (uncomment if you want to exclude full dumps)
+# data/jobs_all.csv
+# data/telegram_jobs.csv

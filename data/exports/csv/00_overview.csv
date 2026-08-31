@@ -1,0 +1,6 @@
+﻿dataset,count,period,source,notes
+Telegram (Tech Jobs Occean) - raw extracted,1283,2024-04-21 to 2026-08-26,Telegram Desktop export messages.html + messages2.html,Before dedup (fingerprint company|title|techs)
+Telegram - deduped (used for metrics),1191,2024-04-21 to 2026-08-26,Telegram,1191 after dedup; 1283 raw => 92 dup removed
+Web - jobs_all.csv (Trustme + Emploitic + LinkedIn),386,2024-08 to 2026-08,Trustme.work + Emploitic.com + LinkedIn guest,386 raw
+Web - jobs_clean.csv (dev-filtered),319,2024-08 to 2026-08,Web filtered,319 after is_dev_job filter
+TOTAL (Telegram + Web clean),1510,2024-04 to 2026-08,All,For combined charts use separately; years only reliable for Telegram + Trustme

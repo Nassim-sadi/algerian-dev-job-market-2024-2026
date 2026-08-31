@@ -1,0 +1,16 @@
+﻿technology,total_jobs,junior,mid,senior,expert,unknown,junior_pct
+Python,64,6,12,42,0,4,9.38
+JavaScript,44,4,9,30,0,1,9.09
+Docker,39,1,7,29,0,2,2.56
+React,35,1,6,25,2,1,2.86
+PostgreSQL,30,4,7,19,0,0,13.33
+Java,27,3,6,17,0,1,11.11
+AWS,27,1,0,24,0,2,3.7
+Kubernetes,23,1,1,20,0,1,4.35
+SQL,22,8,12,2,0,0,36.36
+Azure,21,2,2,17,0,0,9.52
+MySQL,20,4,6,9,1,0,20.0
+Agile,20,4,8,8,0,0,20.0
+Node.js,20,0,2,18,0,0,0.0
+HTML,18,2,7,9,0,0,11.11
+TypeScript,17,0,1,14,0,2,0.0

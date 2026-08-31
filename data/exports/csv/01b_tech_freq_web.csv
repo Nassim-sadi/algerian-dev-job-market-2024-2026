@@ -1,0 +1,31 @@
+﻿technology,count,pct_of_319
+Python,64,20.06
+JavaScript,44,13.79
+Docker,39,12.23
+React,35,10.97
+PostgreSQL,30,9.4
+Java,27,8.46
+AWS,27,8.46
+Kubernetes,23,7.21
+SQL,22,6.9
+Azure,21,6.58
+MySQL,20,6.27
+Agile,20,6.27
+Node.js,20,6.27
+HTML,18,5.64
+TypeScript,17,5.33
+PHP,16,5.02
+CSS,15,4.7
+REST API,15,4.7
+Linux,14,4.39
+Git,13,4.08
+Odoo,13,4.08
+Scrum,12,3.76
+MongoDB,11,3.45
+Angular,11,3.45
+.NET,9,2.82
+Vue,9,2.82
+FastAPI,8,2.51
+Flutter,8,2.51
+ERP,8,2.51
+Spring Boot,8,2.51
