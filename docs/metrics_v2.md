@@ -18,6 +18,8 @@
 * Use `04b_loc_web_norm` (not raw) for geo bar.
 * `00_overview_diff` sheet summarizes diff.
 
-**Files:** `data/exports/metrics_for_graphs.xlsx` kept as v1 archive; `metrics_for_graphs_v2.xlsx` is the smart version. CSVs in `csv_v2/`.
+**v3 Clarification (Telegram-primary):** Telegram (1,191) is the repost hub — it reposts web (Trustme/Emploitic/LinkedIn) + direct. Overlap: exact `title|company` 23/319 (7.2%), title overlap 51, company overlap 38 (Yassir, AYRADE, Icosnet...). **Do not sum to 1,510. Focus graphs on `*_tele` sheets (n=1,191); `*_web` is validation only.** README now reflects Telegram as primary (v0.3.0).
+
+**Files:** `data/exports/metrics_for_graphs.xlsx` kept as v1 archive; `metrics_for_graphs_v2.xlsx` is the smart version (v2 + Telegram-primary). CSVs in `csv_v2/`.
 
 **Note:** JavaScript remains high (24.5%) — it's a language, not a tool, but if you want frameworks only, filter JS/TS out in your chart (already easy from stacks sheet).
