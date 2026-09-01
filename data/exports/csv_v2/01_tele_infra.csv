@@ -1,0 +1,17 @@
+﻿technology,count,pct_of_1191
+PostgreSQL,237,19.9
+Docker,197,16.54
+MySQL,163,13.69
+MongoDB,95,7.98
+Linux,87,7.3
+AWS,81,6.8
+Kubernetes,73,6.13
+Azure,70,5.88
+GCP,54,4.53
+Redis,47,3.95
+Jenkins,36,3.02
+Terraform,28,2.35
+Ansible,26,2.18
+MariaDB,21,1.76
+SQLite,12,1.01
+Elasticsearch,6,0.5

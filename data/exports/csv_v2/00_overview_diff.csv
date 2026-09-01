@@ -1,0 +1,4 @@
+﻿version,issue,fix
+v1 (dumped),Git #1 (33%) — counted as stack,Exclude Git/GitHub/Jira/Agile/HTML-CSS/REST-API/CI-CD from stack ranking
+v1,"Web location 04b: Alger split 4-5 ways (Alger / Alger, Algeria / Algiers / Algeria)",Normalize via CITY_MAP (Alger suburbs → Alger): 34 → collapsed
+v2 (smart),New sheets: stacks_only / infra / tools separated,6 vs 1 tech sheet; location normalized sheet added

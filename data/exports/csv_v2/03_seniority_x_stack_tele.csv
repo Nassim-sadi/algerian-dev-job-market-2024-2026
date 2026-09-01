@@ -1,0 +1,13 @@
+﻿technology,total_jobs,junior,mid,senior,lead,intern,unknown,junior_pct
+React,359,11,12,58,5,6,267,3.06
+JavaScript,292,15,3,40,3,4,227,5.14
+Python,271,17,2,35,4,2,211,6.27
+Node.js,228,9,1,33,6,2,177,3.95
+PHP,171,7,5,22,4,1,132,4.09
+TypeScript,168,5,10,32,1,0,120,2.98
+Java,131,3,0,16,2,1,109,2.29
+PHP/Laravel,126,5,6,15,5,2,93,3.97
+Angular,104,5,3,10,0,2,84,4.81
+Vue.js,103,5,1,9,1,3,84,4.85
+Flutter,103,9,3,10,2,3,76,8.74
+React/Next.js,82,0,4,16,2,2,58,0.0
