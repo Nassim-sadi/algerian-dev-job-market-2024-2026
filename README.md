@@ -3,7 +3,7 @@
 > **Neutral, descriptive analysis of 1,510 developer jobs** (1,191 Telegram + 319 web) • No stack advice — just metrics.
 
 **Coverage:** Apr 2024 – Aug 2026 | 621+ companies | Sources: Telegram (Tech Jobs Occean 🇩🇿) + Trustme.work + Emploitic.com
-**Graph-ready exports:** [`data/exports/metrics_for_graphs.xlsx`](data/exports/metrics_for_graphs.xlsx) (21 sheets) + [`data/exports/csv/`](data/exports/csv/)
+**Graph-ready exports (v2 smart is primary):** [`data/exports/metrics_for_graphs_v2.xlsx`](data/exports/metrics_for_graphs_v2.xlsx) (24 sheets — stacks/infra/tools split, locations normalized) + [`data/exports/csv_v2/`](data/exports/csv_v2/) — v1 kept as archive [`metrics_for_graphs.xlsx`](data/exports/metrics_for_graphs.xlsx). Details: [`docs/metrics_v2.md`](docs/metrics_v2.md)
 
 ---
 
@@ -12,7 +12,7 @@
 | Metric | Value |
 |--------|-------|
 | **Total jobs (deduped)** | **1,510** = 1,191 Telegram + 319 web (dev-filtered) |
-| **Top technologies (Telegram, n=1,191)** | Git 33.0% (393), React 30.1% (359), JavaScript 24.5%, Python 22.8%, PostgreSQL 19.9% |
+| **Top technologies (Telegram, n=1,191)** | React 30.1% (359), JavaScript 24.5%, Python 22.8%, Node.js 19.1%, PHP 14.4% — **v2 stacks only** (`Git 33%` moved to tools sheet `01_tele_tools`) |
 | **Seniority (Telegram)** | unknown 76.0% (905), senior 13.9% (166), **junior 4.2% (50)**, lead 2.3%, mid 2.1%, intern 1.5% |
 | **Seniority (Web, n=319)** | senior 63.9% (204), mid 19.7% (63), junior 11.3% (36) — web is senior-heavy |
 | **Top cities (Telegram)** | Alger 77.8% (927), Constantine 1.5%, Oran 1.4%, Sétif 1.2%, Blida 1.2% |
@@ -40,24 +40,27 @@ Reproduce: `pip install -r requirements.txt && python parse_telegram.py` (requir
 
 ---
 
-## What’s in `data/exports/metrics_for_graphs.xlsx`
+## What’s in `data/exports/metrics_for_graphs_v2.xlsx` (v2 — smart, use this)
 
-Tidy tables — one row = one category, ready for pivot/charts. Also as CSVs in `data/exports/csv/`.
+Tidy tables — one row = one category, ready for pivot/charts. Also as CSVs in `data/exports/csv_v2/`. v1 kept as archive `metrics_for_graphs.xlsx`.
 
 | Sheet | Content | Use |
 |-------|---------|-----|
-| `00_overview` | N raw/deduped/filtered | Coverage slide |
-| `01_tech_freq_tele` / `01b_tech_freq_web` | Technology × count × pct (Top 30) | Bar chart |
+| `00_overview_diff` | v1 → v2 fixes (Git split, location normalized) | Changelog |
+| `01_tele_stacks` / `01b_web_stacks` | **Stacks only** × count × pct (Top 30, no Git/tools) | Bar chart — **use this** |
+| `01_tele_infra` / `01b_web_infra` | Infra/DB (Docker, PostgreSQL…) | Separate bar |
+| `01_tele_tools` / `01b_web_tools` | Tools (Git, Jira, Agile…) | Reference only |
 | `02_seniority_tele` / `02b_seniority_web` | Seniority distribution | Pie |
-| `03_seniority_x_tech_tele` | Tech × junior/mid/senior/unknown + `junior_pct` | Stacked bar |
-| `04_location_tele` | City × count | Map / bar |
+| `03_seniority_x_stack_tele` | Stack × junior/mid/senior/unknown + `junior_pct` | Stacked bar |
+| `04_location_tele` | City × count (already normalized) | Map / bar |
+| `04b_loc_web_norm` | **Web normalized** (Alger 232/72.7% collapsed via `CITY_MAP`) | Map — **use this, not raw** |
+| `04b_loc_web_raw` | Web raw (for audit, 34 variants) | Audit only |
 | `05_remote_tele` | Remote/Hybrid/On-site | Donut |
 | `06_companies_tele` | Top 20 companies by post count | Bar (no PII) |
 | `07_contract_tele` | Contract type (CDI etc.) | Bar — note 98% Unknown in Telegram |
-| `08_year_tele` / `08c_year_x_tech_tele` | Year × count, tech × year pivot | Trend line |
-| `09_sample_*` | 100-row anonymized sample | Example / validation |
+| `08_year_tele` / `08_year_x_stack_tele` | Year × count, stack × year pivot | Trend line |
 
-No contacts/PII in exports. Full anonymized tables are in `data/telegram_jobs.csv` and `data/jobs_clean.csv`.
+No contacts/PII in exports. Full anonymized tables are in `data/telegram_jobs.csv` and `data/jobs_clean.csv`. See [`docs/metrics_v2.md`](docs/metrics_v2.md) for fix details.
 
 ---
 
@@ -74,7 +77,10 @@ No contacts/PII in exports. Full anonymized tables are in `data/telegram_jobs.cs
 │   ├── telegram_jobs.csv       # 1,191 deduped (primary)
 │   ├── jobs_clean.csv          # 319 dev-filtered web
 │   ├── jobs_all.csv            # 386 raw web
-│   └── exports/metrics_for_graphs.xlsx  # Graph-ready
+│   └── exports/
+│       ├── metrics_for_graphs_v2.xlsx  # v2 smart (primary)
+│       ├── metrics_for_graphs.xlsx     # v1 archive (dumped)
+│       └── csv_v2/             # v2 sheets as CSV
 ├── FINAL_REPORT.md         # Previous detailed report (archived)
 └── requirements.txt
 ```
@@ -95,12 +101,12 @@ No contacts/PII in exports. Full anonymized tables are in `data/telegram_jobs.cs
 ## Citation
 
 ```
-Algerian Developer Job Market 2024-2026 (1,510 jobs)
+Algerian Developer Job Market 2024-2026 (1,510 jobs, v2 smart)
 Sources: Telegram Tech Jobs Occean, Trustme.work, Emploitic.com
-https://github.com/YOUR_USER/algerian-dev-job-market-2024-2026
+https://github.com/Nassim-sadi/algerian-dev-job-market-2024-2026 (v2: metrics_for_graphs_v2.xlsx)
 ```
 
-Set `YOUR_USER` after creating the GitHub repo. For academic use, pin the release tag (e.g., `v0.1.0`).
+Cite v2 for graphs (stacks/infra split, normalized locations). Pin release `v0.2.0` for academic use.
 
 ---
 
@@ -111,7 +117,8 @@ pip install -r requirements.txt
 # Telegram: place messages.html + messages2.html in data/raw/ or set TELEGRAM_EXPORT_DIR
 python parse_telegram.py
 python clean_and_analyze.py
-python build_metrics_export.py  # -> data/exports/metrics_for_graphs.xlsx
+python build_metrics_export_v2.py  # -> data/exports/metrics_for_graphs_v2.xlsx (smart)
+# v1: python build_metrics_export.py -> metrics_for_graphs.xlsx (archived)
 ```
 
 PRs welcome — especially fixes to `extract_level` heuristics and `TECH_ALIASES`.
