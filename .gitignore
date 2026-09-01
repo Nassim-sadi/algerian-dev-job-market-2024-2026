@@ -36,3 +36,4 @@ desktop.ini
 # Large/derived - keep aggregated only (uncomment if you want to exclude full dumps)
 # data/jobs_all.csv
 # data/telegram_jobs.csv
+docs/linkedin_post.md
