@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 from collections import defaultdict
 
 
-EXPORT_DIR = r"D:\ChatExport_2026-08-26"
+EXPORT_DIR = os.environ.get("TELEGRAM_EXPORT_DIR", os.path.join("data", "raw"))
 OUTPUT_CSV = os.path.join("data", "telegram_jobs.csv")
 OUTPUT_RAW = os.path.join("data", "telegram_jobs_raw.csv")
 
@@ -923,6 +923,12 @@ def main():
             all_jobs.extend(jobs)
 
     print(f"\nTotal raw jobs extracted: {len(all_jobs)}")
+
+    if not all_jobs:
+        raise SystemExit(
+            f"No messages found in {EXPORT_DIR!r}. "
+            "Place messages.html + messages2.html there or set TELEGRAM_EXPORT_DIR."
+        )
 
     # Write raw (before dedup)
     with open(OUTPUT_RAW, "w", newline="", encoding="utf-8") as f:

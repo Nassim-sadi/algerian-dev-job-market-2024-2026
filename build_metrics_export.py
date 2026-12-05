@@ -9,7 +9,7 @@ import pandas as pd
 from collections import Counter
 from pathlib import Path
 
-BASE = Path("E:/Projects/scraping")
+BASE = Path(__file__).resolve().parent
 TELE = BASE / "data/telegram_jobs.csv"
 CLEAN = BASE / "data/jobs_clean.csv"
 OUT_DIR = BASE / "data/exports"
