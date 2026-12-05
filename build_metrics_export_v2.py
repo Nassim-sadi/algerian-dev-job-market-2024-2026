@@ -13,7 +13,7 @@ from collections import Counter
 from pathlib import Path
 import re
 
-BASE = Path("E:/Projects/scraping")
+BASE = Path(__file__).resolve().parent
 TELE = BASE / "data/telegram_jobs.csv"
 CLEAN = BASE / "data/jobs_clean.csv"
 OUT_XLSX = BASE / "data/exports/metrics_for_graphs_v2.xlsx"
